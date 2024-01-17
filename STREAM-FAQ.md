@@ -1,9 +1,12 @@
 This page provides responses to commonly asked questions in the live chat of the stream
 
 
-# What exactly is the Professor Oak challenge?
+# What is this bot doing?
 
-## CORE RULES​
+the bot is attempting a shiny profressor oak challenge in Pokemon Crystal
+
+
+# What exactly is the Professor Oak challenge?
 
 1. You must get every single Pokémon before each gym. It's not enough just to get your starter, Pidgey, Rattata, both Nidoran, Caterpie, etc. in Kanto before fighting Brock, for example, but you have to get them to their highest evolution stage possible. In the example I mentioned, that means getting Venusaur/Charizard/Blastoise, Pidgeot, Raticate, Nidorino, Nidorina, Butterfree, and whatever other Pokémon you can get your hands on at that point of time.
 2. You are only allowed to use one game copy if it's a game that has an alternate version, and you are not allowed to trade for Pokédex entries, evolutions, or version exclusives.
