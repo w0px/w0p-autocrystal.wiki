@@ -21,6 +21,34 @@ a detailed overview of the sections can be found here: https://docs.google.com/s
 
 # What exactly are DVs and Hidden Power?
 
+How Stats Work
+Although the base stats in the first two generations have remained the same since their inception and although the maximum stats of an individual Pokemon are similar to those in later generations, the calculations involved are quite different. What we now call IVs are generally referred to in generations I and II as DVs, or diversification values. Similarly, an analog to EVs is used, called stat experience or stat exp., to determine the growth of a Pokemon's stats. Unlike the later generations, however, there is no cap on EVs and no natures to influence a Pokemon's stats.
+
+DVs range from 0 to 15, and stat exp. can reach up to 65535 in all stats of the same Pokemon. These numbers, along with the Pokemon's base stats and level, are used in the following stat formulae:
+
+STAT = int(((BaseStat + DV)*2+StatPoint)*Level/100)+E
+
+where E = Level + 10 for HP
+E = 5 for any other stat.
+
+And StatPoint = int((SQRT(StatExp-1)+1)/4)
+Hence, the Stat Exp. caps at 65025. Because the amount is rounded down during calculation, only 63002 are necessary.
+
+The Special DV
+Although the Special stat in RBY was split into Special Attack and Special Defense in GSC, they still hold a special bond in regards to their DVs. In order to keep reverse compatibility with RBY, Special Attack and Special Defense actually share the same DV. For instance, a flawless Pokemon caught or bred in GSC will remain flawless when it is traded back to RBY.
+
+The HP DV
+Not to be outdone, the HP stat undergoes some quirks. In the Pokemon's data structure, only four DVs are stored: Attack, Defense, Speed, and Special. The HP DV is determined by the last bit of each of these four DVs. An odd Attack DV adds 8, Defense adds 4, Speed adds 2, and Special adds 1. For example, a Lugia with the DVs 5 Atk, 15 Def, 13 Spe, and 13 Spc will have the following HP:
+
+Attack = Odd, HP += 8
+Defense = Odd, HP += 4
+Speed = Odd, HP += 2
+Special = Odd, HP += 1
+resulting in an HP stat of 15.
+
+On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 8 + 4 + 0 + 1, or 13 HP.
+(source: https://www.smogon.com/ingame/guides/rby_gsc_stats)
+
 Hidden Power is an attack that can vary in power and type, depending on the user's DVs, or Deter Values. DVs are like built-in Pokemon genes - they determine how strong a certain Pokemon can be. Each Pokemon that you fight has a random DV for every stat, ranging from 0 - 15. If the Pokemon has 15 for a DV, then it can have the max possible stat for that specie. Likewise, if it has a DV of 0, then it will have the lowest possible stat.
 
 further explaination and calculation examples can be found here:
