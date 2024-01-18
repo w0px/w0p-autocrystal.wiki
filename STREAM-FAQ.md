@@ -25,7 +25,3 @@ Hidden Power is an attack that can vary in power and type, depending on the user
 
 further explaination and calculation examples can be found here:
 http://www.psypokes.com/gsc/dvguide.php
-
-
-
-
