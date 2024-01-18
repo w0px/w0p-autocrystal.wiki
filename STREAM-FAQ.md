@@ -3,8 +3,7 @@ This page provides responses to commonly asked questions in the live chat of the
 
 # What is this bot doing?
 
-the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal
-
+the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wors similiar to the regular Professor Oak Challenge exept every Pokemon has to be shiny.
 
 # What exactly is the Professor Oak challenge?
 
