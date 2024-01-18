@@ -3,7 +3,7 @@ This page provides responses to commonly asked questions in the live chat of the
 
 # What is this bot doing?
 
-the bot is attempting a shiny profressor oak challenge in Pokemon Crystal
+the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal
 
 
 # What exactly is the Professor Oak challenge?
@@ -25,3 +25,9 @@ Hidden Power is an attack that can vary in power and type, depending on the user
 
 further explaination and calculation examples can be found here:
 http://www.psypokes.com/gsc/dvguide.php
+
+# what happens when a shiny Pokemon is encountered? 
+
+# what do all the values in the stream mean?
+
+# stream !commands
