@@ -1,5 +1,8 @@
 This page provides responses to commonly asked questions in the live chat of the stream
 
+![tumblr_245fdc0e8be3e7d72645078540c55720_4493586e_1280](https://github.com/w0px/w0p-autocrystal/assets/152983879/b22d4825-f3eb-4f6e-aed2-d45766f7d7f6)
+
+
 
 # What is this bot doing?
 
@@ -61,4 +64,4 @@ http://www.psypokes.com/gsc/dvguide.php
 
 # stream !commands
 
-![Unsdsdfsdftitled-1](https://github.com/w0px/w0p-autocrystal/assets/152983879/42a75e70-1f55-4a19-b8dc-49e6097119de)
+
