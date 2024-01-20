@@ -16,7 +16,8 @@ the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wo
 
 as already mentioned above the game is divided into sections and the bot has to catch every pokemon obtainable in each section before heading on to the next one.
 
-a detailed overview of the sections can be found here: https://docs.google.com/spreadsheets/d/11JDe2W006e0slXKE2kSJ_IZLneNcH-_N4ohEOshB8Vc/edit#gid=0
+a detailed overview of the sections can be found here: 
+https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit?usp=sharing
 
 # What exactly are DVs and Hidden Power?
 
@@ -48,6 +49,7 @@ Special = Odd, HP += 1
 resulting in an HP stat of 15.
 
 On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 8 + 4 + 0 + 1, or 13 HP.
+
 (source: https://www.smogon.com/ingame/guides/rby_gsc_stats)
 
 further explaination and calculation examples can be found here:
