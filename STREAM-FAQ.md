@@ -60,4 +60,5 @@ http://www.psypokes.com/gsc/dvguide.php
 # what do all the values in the stream mean?
 
 # stream !commands
-![image](https://github.com/w0px/w0p-autocrystal/assets/152983879/7d7a1a92-355c-4ca8-9a8b-db3fe8f22fac)
+
+![Unsdsdfsdftitled-1](https://github.com/w0px/w0p-autocrystal/assets/152983879/42a75e70-1f55-4a19-b8dc-49e6097119de)
