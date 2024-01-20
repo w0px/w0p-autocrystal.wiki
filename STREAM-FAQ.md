@@ -60,5 +60,11 @@ http://www.psypokes.com/gsc/dvguide.php
 # what do all the values in the stream mean?
 
 # stream !commands
-
+!commands - Will link you to a full list of commands.
+!faq - Will link you to this page! Feel free to use this if anyone asks a question answered here.
+!target - Responds with the current shiny target(s) and encounter rates.
+!phase guide - 
+!map - Links to a [Map of Pokemon Emerald](https://pkmnmap.com/) (click on a location to view spawn rates):
+!download - Links to the Github repo.
+!discord - Links to [the Discord](https://discord.gg/CXQDjGSeyV)
 
