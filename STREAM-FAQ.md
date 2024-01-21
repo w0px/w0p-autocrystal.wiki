@@ -55,10 +55,28 @@ On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 
 further explaination and calculation examples can be found here:
 http://www.psypokes.com/gsc/dvguide.php
 
-# what happens when a shiny Pokemon is encountered? 
+# What happens when a shiny Pokemon is encountered? 
 when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom] (https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
 
 # what do all the values in the stream mean?
+Local Time: my local real life time 
+Session Timer: start of the farm session
+Session Encounters: total amount of pokemon encountered in the session time
+Encounters since last shiny: total amount of pokemon encountered since the last shiny pokemon encounter. Also referenced as "Phase"
+Total Encounters: all time total amount of encounters 
+Total Shinies: all time total amount of shiny pokemon encountered (with duplicates)
+
+Longest Streak: longest encounter streak in the session
+Daytime: current in-game daytime (this is relevant because encounters change depending on the time of the day: morning, day, night)
+
+Current Encounter: shows the latest pokemon encountered and its stats (Attack, Defense, Speed, Special) aswell as the held item and the encounter streak
+Most Recent Shinies: shows the 3 most recent shiny pokemon encountered and their stats, held item and encounter time
+
+Current Target: shows the most important current shiny targets (there can be more potentially needed shinies "current target" will just show the most desired ones - for a detailed overview you can check the [live dex](https://shinydexlog.live/) the pokeball to the right of the sprite does indicate if the species was already caught)
+
+Session DV Records: shows the pokemon with the highest DVs of the current session
+Recent Encounters: a list of recent pokemon encountered
+Current Section Unique Shinies: shows the total number of unique shiny pokemon obtained until the section is complete
 
 # stream !commands
 
