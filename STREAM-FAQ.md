@@ -28,14 +28,6 @@ Although the base stats in the first two generations have remained the same sinc
 
 DVs range from 0 to 15, and stat exp. can reach up to 65535 in all stats of the same Pokemon. These numbers, along with the Pokemon's base stats and level, are used in the following stat formulae:
 
-STAT = int(((BaseStat + DV)*2+StatPoint)*Level/100)+E
-
-where E = Level + 10 for HP
-E = 5 for any other stat.
-
-And StatPoint = int((SQRT(StatExp-1)+1)/4)
-Hence, the Stat Exp. caps at 65025. Because the amount is rounded down during calculation, only 63002 are necessary.
-
 The Special DV
 Although the Special stat in RBY was split into Special Attack and Special Defense in GSC, they still hold a special bond in regards to their DVs. In order to keep reverse compatibility with RBY, Special Attack and Special Defense actually share the same DV. For instance, a flawless Pokemon caught or bred in GSC will remain flawless when it is traded back to RBY.
 
@@ -50,10 +42,10 @@ resulting in an HP stat of 15.
 
 On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 8 + 4 + 0 + 1, or 13 HP.
 
-(source: https://www.smogon.com/ingame/guides/rby_gsc_stats)
+[source:](https://www.smogon.com/ingame/guides/rby_gsc_stats)
 
-further explaination and calculation examples can be found here:
-http://www.psypokes.com/gsc/dvguide.php
+further explaination and calculation examples can be found [here:]
+(http://www.psypokes.com/gsc/dvguide.php)
 
 # What happens when a shiny Pokemon is encountered? 
 when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom] (https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
