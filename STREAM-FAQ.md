@@ -56,17 +56,20 @@ further explaination and calculation examples can be found here:
 http://www.psypokes.com/gsc/dvguide.php
 
 # what happens when a shiny Pokemon is encountered? 
+when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom] (https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
 
 # what do all the values in the stream mean?
 
 # stream !commands
 
 ***
-- !commands - Will link you to a full list of commands.
-- !faq - Will link you to this page! Feel free to use this if anyone asks a question answered here.
-- !target - Responds with the current shiny target(s) and encounter rates.
-- !phase guide - 
-- !map - Links to a [Map of Pokemon Emerald](https://pkmnmap.com/) (click on a location to view spawn rates):
-- !download - Links to the Github repo.
-- !discord - Links to [the Discord](https://discord.gg/CXQDjGSeyV)
+- !commands - Will link you to a full list of commands
+- !map - Links to a [interactive map](https://simplyblgdev.github.io/Pokemon/Johto)
+- !faq - Will link you to this page! Feel free to use this if anyone asks a question answered here
+- !github - Links to the [Github repo](https://github.com/w0px/w0p-autocrystal)
+- !target - Responds with the current shiny target(s) and encounter rates
+- !section guide -  [Phase Guide Spreadsheet](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit#gid=0)
+
+
+
 
