@@ -12,7 +12,7 @@ the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wo
 
 3. You are not allowed to use glitches or hacking to get more Pokémon or rare candies, all of the grinding has to be done by hand. Any rare candies you get from the ability Pickup or any that you find that are hidden are allowed, however. It is also allowed (and advisable) in eligible games to use the experience share, Poke Amie to get an exp. boost, delay your Pokémon's evolution to get an exp. boost, and/or reset for better rng to help you go faster, whether that be resetting for a low encounter rate or getting more rare candies from Pickup. At the end of the day, most of the progress you will make is how much time you spend grinding encounters!
 
-## Sections
+# Sections
 
 as already mentioned above the game is divided into sections and the bot has to catch every pokemon obtainable in each section before heading on to the next one.
 
