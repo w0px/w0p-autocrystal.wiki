@@ -3,7 +3,7 @@ This page provides responses to commonly asked questions in the live chat of the
 
 # What is this bot doing?
 
-the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It works similiar to the regular Professor Oak Challenge exept every Pokemon has to be shiny.
+The bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It works similiar to the regular Professor Oak Challenge exept every Pokemon has to be shiny.
 
 # What exactly is the Professor Oak challenge?
 
@@ -14,13 +14,12 @@ the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wo
 
 # Sections
 
-as already mentioned above the game is divided into sections and the bot has to catch every pokemon obtainable in each section before heading on to the next one.
+As already mentioned above the game is divided into sections and the bot has to catch every pokemon obtainable in each section before heading on to the next one.
 
 [a detailed overview of the sections can be found here](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit?usp=sharing)
 
 # What exactly are DVs and Stats?
 
-How Stats Work
 Although the base stats in the first two generations have remained the same since their inception and although the maximum stats of an individual Pokemon are similar to those in later generations, the calculations involved are quite different. What we now call IVs are generally referred to in generations I and II as DVs, or diversification values. Similarly, an analog to EVs is used, called stat experience or stat exp., to determine the growth of a Pokemon's stats. Unlike the later generations, however, there is no cap on EVs and no natures to influence a Pokemon's stats.
 
 DVs range from 0 to 15, and stat exp. can reach up to 65535 in all stats of the same Pokemon. These numbers, along with the Pokemon's base stats and level, are used in the following stat formulae:
@@ -43,9 +42,9 @@ On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 
 [further explaination and calculation examples](http://www.psypokes.com/gsc/dvguide.php)
 
 # What happens when a shiny Pokemon is encountered? 
-when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom](https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
+When a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom](https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
 
-# what do all the values in the stream mean?
+# What do all the values in the stream mean?
 - Local Time: my local real life time 
 - Session Timer: start of the farm session
 - Session Encounters: total amount of pokemon encountered in the session time
@@ -66,7 +65,7 @@ when a shiny pokemon is encountered the bot stops and sends me a push notificati
 - Recent Encounters: a list of recent pokemon encountered
 - Current Section Unique Shinies: shows the total number of unique shiny pokemon obtained until the section is complete
 
-# stream !commands
+# Stream !commands
 
 ***
 - !commands - Will link you to a full list of commands
