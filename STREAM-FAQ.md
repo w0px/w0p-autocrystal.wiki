@@ -16,12 +16,9 @@ the bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wo
 
 as already mentioned above the game is divided into sections and the bot has to catch every pokemon obtainable in each section before heading on to the next one.
 
-a detailed overview of the sections can be found here: 
-https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit?usp=sharing
+[a detailed overview of the sections can be found here](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit?usp=sharing)
 
-# What exactly are DVs and Hidden Power?
-
-Hidden Power is an attack that can vary in power and type, depending on the user's DVs, or Deter Values. DVs are like built-in Pokemon genes - they determine how strong a certain Pokemon can be. Each Pokemon that you fight has a random DV for every stat, ranging from 0 - 15. If the Pokemon has 15 for a DV, then it can have the max possible stat for that specie. Likewise, if it has a DV of 0, then it will have the lowest possible stat.
+# What exactly are DVs and Stats?
 
 How Stats Work
 Although the base stats in the first two generations have remained the same since their inception and although the maximum stats of an individual Pokemon are similar to those in later generations, the calculations involved are quite different. What we now call IVs are generally referred to in generations I and II as DVs, or diversification values. Similarly, an analog to EVs is used, called stat experience or stat exp., to determine the growth of a Pokemon's stats. Unlike the later generations, however, there is no cap on EVs and no natures to influence a Pokemon's stats.
@@ -42,13 +39,11 @@ resulting in an HP stat of 15.
 
 On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 8 + 4 + 0 + 1, or 13 HP.
 
-[source:](https://www.smogon.com/ingame/guides/rby_gsc_stats)
-
-further explaination and calculation examples can be found [here:]
-(http://www.psypokes.com/gsc/dvguide.php)
+[source](https://www.smogon.com/ingame/guides/rby_gsc_stats)
+[further explaination and calculation examples](http://www.psypokes.com/gsc/dvguide.php)
 
 # What happens when a shiny Pokemon is encountered? 
-when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom] (https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
+when a shiny pokemon is encountered the bot stops and sends me a push notification. Since the supply of Pokeballs is limited in section 1 the catching will be manually. In section 2 we can farm unlimited poke$ with wild paras holding [Big Mushroom](https://bulbapedia.bulbagarden.net/wiki/Big_Mushroom) so automated catching is an option.
 
 # what do all the values in the stream mean?
 - Local Time: my local real life time 
