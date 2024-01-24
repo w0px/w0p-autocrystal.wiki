@@ -65,6 +65,8 @@ When a shiny pokemon is encountered the bot stops and sends me a push notificati
 - Recent Encounters: a list of recent pokemon encountered
 - Current Section Unique Shinies: shows the total number of unique shiny pokemon obtained until the section is complete
 
+# Are the shiny odds manipulated?
+No, we are using a vanilla version of US Crystal nothing is manipulated.
 # Stream !commands
 
 ***
