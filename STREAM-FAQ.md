@@ -75,7 +75,7 @@ No, we are using a vanilla version of US Crystal nothing is manipulated.
 - !faq - Will link you to this page! Feel free to use this if anyone asks a question answered here
 - !github - Links to the [Github repo](https://github.com/w0px/w0p-autocrystal)
 - !target - Responds with the current shiny target(s) and encounter rates
-- !section guide -  [Phase Guide Spreadsheet](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit#gid=0)
+- !sections -  [Section Guide Spreadsheet](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit#gid=0)
 
 
 
