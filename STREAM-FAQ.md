@@ -32,6 +32,10 @@ As already mentioned above the game is divided into sections and the bot has to 
 
 [a detailed overview of the sections can be found here](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit?usp=sharing)
 
+# Does the bot read the game memory?
+
+Yes, the bot reads certain areas of the memory and RAM values. This is used, among other things, to read out stats, held items and the location.
+
 # What exactly are DVs and Stats?
 
 Although the base stats in the first two generations have remained the same since their inception and although the maximum stats of an individual Pokemon are similar to those in later generations, the calculations involved are quite different. What we now call IVs are generally referred to in generations I and II as DVs, or diversification values. Similarly, an analog to EVs is used, called stat experience or stat exp., to determine the growth of a Pokemon's stats. Unlike the later generations, however, there is no cap on EVs and no natures to influence a Pokemon's stats.
