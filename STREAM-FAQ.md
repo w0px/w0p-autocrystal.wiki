@@ -7,7 +7,27 @@ The bot is attempting a Shiny Profressor Oak Challenge in Pokemon Crystal. It wo
 
 # What is a shiny Pokémon?
 
-Shiny Pokémon are rare variants of Pokémon that are differently colored than other Pokémon of their species. In generation 2 the shiny odds are 1 in 8192. 
+Shiny Pokémon are rare variants of Pokémon that are differently colored than other Pokémon of their species.
+
+In the generation 1 and 2 games, four numbers are rolled from 0-15: the Attack DV, Defense DV, Speed DV, and Special DV. These numbers factor into how the stats of a Pokémon are calculated.
+
+
+(side note: HP has its own Determinate Value, but it is not rolled.
+It is instead calculated using the other four DV’s. Thus, the HP DV
+is not relevant.)
+
+Shininess is determined by DV's. In order for a Pokémon to be shiny, the following requirements must be met:
+The Defense DV must be `10`.
+The Speed DV must be `10`.
+The Special DV must be `10`.
+The Attack DV must be `2, 3, 6, 7, 10, 11, 14, or 15`.
+
+This sounds oddly specific at first, but these numbers all have a third bit of 1 when put into binary.
+e.g. `2 is 0010, 7 is 0111, 15 is 1111`, so they’re included, but `5 is 0101`, so it is not included.
+
+The chance of rolling a DV of exactly `10 is 1/16`, and the chance of rolling a valid attack DV is `8/16`.
+
+or `1/8192` when simplified.
 
 ![](https://daily.pokecommunity.com/wp-content/uploads/2017/09/119-Shiny.gif)
 
@@ -48,11 +68,11 @@ Although the Special stat in RBY was split into Special Attack and Special Defen
 The HP DV
 Not to be outdone, the HP stat undergoes some quirks. In the Pokemon's data structure, only four DVs are stored: Attack, Defense, Speed, and Special. The HP DV is determined by the last bit of each of these four DVs. An odd Attack DV adds 8, Defense adds 4, Speed adds 2, and Special adds 1. For example, a Lugia with the DVs 5 Atk, 15 Def, 13 Spe, and 13 Spc will have the following HP:
 
-Attack = Odd, HP += 8
-Defense = Odd, HP += 4
-Speed = Odd, HP += 2
-Special = Odd, HP += 1
-resulting in an HP stat of 15.
+`Attack = Odd, HP += 8`
+`Defense = Odd, HP += 4`
+`Speed = Odd, HP += 2`
+`Special = Odd, HP += 1`
+`resulting in an HP stat of 15.`
 
 On the other hand, a Dragonite with 15 Atk, 3 Def, 10 Spe, and 11 Spc will have 8 + 4 + 0 + 1, or 13 HP.
 
@@ -95,6 +115,132 @@ No, we are using a vanilla version of US Crystal nothing is manipulated.
 - !target - Responds with the current shiny target(s) and encounter rates
 - !sections -  [Section Guide Spreadsheet](https://docs.google.com/spreadsheets/d/12sxpVf-UUiXKwWE58XQEb0qbPFfLzUi3IpwTCqw7g-Y/edit#gid=0)
 
+# Unown Letter generation and why I and V are the only shiny letters
+
+As some of you probably know, only certain letters can be shiny, and that’s because Unown forms are ALSO generated using a Pokemon’s DV's. This can affect the probability, but by how much?
+
+_To be specific, only the letters I and V can be shiny. Why is that? Let’s talk about how Unown letters are actually generated using the DV's._
 
 
+Let’s say, for example, that the game rolls an Unown with a 5 Attack DV, a 12 Defense DV, a 10 Speed DV, and a 15 Special DV.
+
+First let’s write out the DV's in order:
+`5 12 10 15`
+
+Now, let’s put them in binary:
+`0101 1100 1010 1111`
+
+At this point, the game takes the two middle bits of each number and turns them into a single 8-bit number:
+
+`0101 1100 1010 1111  ———> 10100111`
+
+Now let’s convert this magic number back into decimal. We should get a number between 0 and 255:
+
+`10100111 = 128+32+4+2+1 = 167`
+
+
+Alright, so admittedly, this next part is pretty clever. The game uses this magic number to determine the Unown letter through the following table:
+`A: 0-9`
+`B: 10-19`
+`C: 20-29`
+`D: 30-39`
+`E: 40-49`
+`F: 50-59`
+`G: 60-69`
+`H: 70-79`
+`I: 80-89`
+`J: 90-99`
+`K: 100-109`
+`L: 110-119`
+`M: 120-129`
+`N: 130-139`
+`O: 140-149`
+`P: 150-159`
+`Q: 160-169`
+`R: 170-179`
+`S: 180-189`
+`T: 190-199`
+`U: 200-209`
+`V: 210-219`
+`W: 220-229`
+`X: 230-239`
+`Y: 240-249`
+`Z: 250-255 (yes, this means Z is less common than other letters)`
+
+
+_Therefore, our mystery Unown with the DV's of 5, 12, 10, 15 will be a Q. How quaint._
+
+So… where do I and V come into the picture?
+Well, remember: Out of the 65536 possible arrangements of DV's, only 8 of them produce a shiny. 
+Let’s run this process again with each of these DV sets and see what letters we get:
+
+`DV's: 2 10 10 10`
+`Binary: 0010 1010 1010 1010`
+`Middle bits: 01010101`
+`Magic #: 85`
+`Unown Letter I`
+
+`DV's: 3 10 10 10`
+`Binary: 0011 1010 1010 1010`
+`Middle bits: 01010101`
+`Magic #: 85`
+`Unown Letter I`
+
+`DV's: 6 10 10 10`
+`Binary: 0110 1010 1010 1010`
+`Middle bits: 11010101`
+`Magic #: 213`
+`Unown Letter V`
+
+`DV's: 7 10 10 10`
+`Binary: 0111 1010 1010 1010`
+`Middle bits: 11010101`
+`Magic #: 213`
+`Unown Letter V`
+`DV's: 10 10 10 10`
+`Binary: 1010 1010 1010 1010`
+`Middle bits: 01010101`
+`Magic #: 85`
+`Unown Letter I`
+
+`DV's: 11 10 10 10`
+`Binary: 1011 1010 1010 1010`
+`Middle bits: 01010101`
+`Magic #: 85`
+`Unown Letter I`
+
+`DV's: 14 10 10 10`
+`Binary: 1110 1010 1010 1010`
+`Middle bits: 11010101`
+`Magic #: 213`
+`Unown Letter V`
+
+`DV's: 15 10 10 10`
+`Binary: 1111 1010 1010 1010`
+`Middle bits: 11010101`
+`Magic #: 213`
+`Unown Letter V`
+
+
+Therefore, only the letters I and V can be shiny.
+
+
+## Finding the actual probability of encountering a shiny Unown
+
+Ok, but there are still 8 out of 65536 DV arrangements that work, right? Why is it not 1/8192? 
+Well… unfortunately, that’s because the bot can only find the letters A-K right now because it doesn’t have the necessary badges to reach the other puzzles.
+
+When generating an Unown, the game rolls the DV's, checks the letter, and makes sure that it’s a letter you’ve unlocked. If it’s not a letter that you’ve unlocked, the game re-rolls the DV's until you get a letter that you’ve unlocked.
+In other words, since the bot cannot find the letter V, there are only 4 possible DV arrangements that produce a shiny Unown, and they all produce the letter I.
+
+### Ok, but 4 out of how many? How many possible DV arrangements give the letters A-K?
+Believe it or not, each of the 256 magic numbers has exactly 256 corresponding DV arrangements, and it IS uniformly distributed.
+
+So, since there are 110 magic numbers that produce a letter A-K (0-109), the total number of DV arrangements that produce a letter A-K is 110 x 256 = 28160. The other 37376 produce a letter that the game hasn’t unlocked yet and will be immediately rerolled.
+Conclusion
+
+There are only 4 possible DV arrangements that produce a shiny Unown, and they all produce the letter I.
+Since the player can only encounter Unown with the letters A-K, there are 28,160 possible DV arrangements that will not get rerolled.
+The probability as a fraction is therefore 4/28160, or 1/7040 when simplified.
+In conclusion, the chance of the bot finding a shiny Unown is 1/7040, which is better than normal odds.
 
