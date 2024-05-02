@@ -234,6 +234,9 @@ When generating an Unown, the game rolls the DV's, checks the letter, and makes 
 In other words, since the bot cannot find the letter V, there are only 4 possible DV arrangements that produce a shiny Unown, and they all produce the letter I.
 
 ### Ok, but 4 out of how many? How many possible DV arrangements give the letters A-K?
+
+***
+
 Believe it or not, each of the 256 magic numbers has exactly 256 corresponding DV arrangements, and it IS uniformly distributed.
 
 So, since there are 110 magic numbers that produce a letter A-K (0-109), the total number of DV arrangements that produce a letter A-K is 110 x 256 = 28160. The other 37376 produce a letter that the game hasn’t unlocked yet and will be immediately rerolled.
