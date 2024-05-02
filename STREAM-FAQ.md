@@ -247,3 +247,4 @@ Since the player can only encounter Unown with the letters A-K, there are 28,160
 The probability as a fraction is therefore 4/28160, or 1/7040 when simplified.
 In conclusion, the chance of the bot finding a shiny Unown is 1/7040, which is better than normal odds.
 
+credit: CosmicAngel233
